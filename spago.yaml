@@ -1,4 +1,5 @@
 package:
+  name: catenable-lists
   dependencies:
     - control
     - foldable-traversable
@@ -7,8 +8,53 @@ package:
     - prelude
     - tuples
     - unfoldable
-  name: "catenable-lists"
-
+  test:
+    main: Test.Main
+    dependencies:
+      - arrays
+      - assert
+      - console
+      - effect
 workspace:
   packageSet:
-    registry: 73.3.0
+    registry: 77.10.1
+  extraPackages:
+    arrays:
+      git: "https://github.com/0x000000000000000000001/phpurs-arrays.git"
+      ref: "master"
+    assert:
+      git: "https://github.com/0x000000000000000000001/phpurs-assert.git"
+      ref: "master"
+    console:
+      git: "https://github.com/0x000000000000000000001/phpurs-console.git"
+      ref: "master"
+    effect:
+      git: "https://github.com/0x000000000000000000001/phpurs-effect.git"
+      ref: "master"
+    foldable-traversable:
+      git: "https://github.com/0x000000000000000000001/phpurs-foldable-traversable.git"
+      ref: "master"
+    functions:
+      git: "https://github.com/0x000000000000000000001/phpurs-functions.git"
+      ref: "master"
+    lazy:
+      git: "https://github.com/0x000000000000000000001/phpurs-lazy.git"
+      ref: "master"
+    partial:
+      git: "https://github.com/0x000000000000000000001/phpurs-partial.git"
+      ref: "master"
+    prelude:
+      git: "https://github.com/0x000000000000000000001/phpurs-prelude.git"
+      ref: "master"
+    refs:
+      git: "https://github.com/0x000000000000000000001/phpurs-refs.git"
+      ref: "master"
+    st:
+      git: "https://github.com/0x000000000000000000001/phpurs-st.git"
+      ref: "master"
+    unfoldable:
+      git: "https://github.com/0x000000000000000000001/phpurs-unfoldable.git"
+      ref: "master"
+    unsafe-coerce:
+      git: "https://github.com/0x000000000000000000001/phpurs-unsafe-coerce.git"
+      ref: "master"
